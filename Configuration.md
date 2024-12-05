@@ -1,25 +1,3 @@
-## Installation
-
-Just follow these two simple steps:
-
-#### 1. Install the Package from [NuGet](https://www.nuget.org/packages/stbychkov.AutoLoggerMessage)
-
-```shell
-dotnet add package stbychkov.AutoLoggerMessage
-```
-
-#### 2. Enable interceptors
-
-Interceptors can be enabled either for a specific project or globally by defining them in
-the [Directory.Build.props](./src/Directory.Build.props) file
-
-```xml
-
-<PropertyGroup>
-    <InterceptorsPreviewNamespaces>$(InterceptorsPreviewNamespaces);Microsoft.Extensions.Logging.AutoLoggerMessage</InterceptorsPreviewNamespaces>
-</PropertyGroup>
-```
-
 ## Configuration
 
 The source generator has a few configurable properties that control its behavior.
